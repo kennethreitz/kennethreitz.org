@@ -6,7 +6,7 @@ Earlier this spring I wrote a few essays about [PyTheory](/software/pytheory), t
 
 But everything it can do has lived behind one gate: `pip install pytheory`. For a programmer, that's not a gate at all. For everyone else, it's the whole wall.
 
-So the library has a front door now. It's called [PyTheory Playground](https://playground.kennethreitz.org), it runs in your browser, and there is nothing to install. You pick a chord and watch the fingering appear. You hum a melody and get it back harmonized. You tune your guitar against a strobe. Every result on every page is computed live, on the server, by the same library you'd get from `pip`. The browser is just the doorway.
+So the library has a front door now. It's called [PyTheory Playground](https://playground.pytheory.org), it runs in your browser, and there is nothing to install. You pick a chord and watch the fingering appear. You hum a melody and get it back harmonized. You tune your guitar against a strobe. Every result on every page is computed live, on the server, by the same library you'd get from `pip`. The browser is just the doorway.
 
 ## The Tour
 
@@ -29,7 +29,7 @@ The playground does none of that. The frontend is about nineteen hundred lines o
 Which means the playground isn't really an app with an API. It's an API wearing an app:
 
 ```console
-$ curl "https://playground.kennethreitz.org/api/tools/identify?frets=x,3,2,0,1,0"
+$ curl "https://playground.pytheory.org/api/tools/identify?frets=x,3,2,0,1,0"
 {"name": "C major", "tones": ["E4", "C4", "G3", "E3", "C3"], ...}
 ```
 
@@ -53,4 +53,4 @@ And it's my whole stack, top to bottom, which I won't pretend isn't part of the 
 
 I don't know who needs a modulation planner with pivot chords, or microtonal audio for Bohlen–Pierce scales, or a strobe tuner that speaks Hindustani solfège. Statistically, almost nobody. But the marginal cost of sharing it is zero, and somewhere out there is a person who will hum a melody into their laptop, hear it come back harmonized, and feel the little jolt of *oh, that's what I was singing*. That person doesn't care that it's Python. They shouldn't have to.
 
-The weird chord at 2am finally has a doorbell. Ring it: [playground.kennethreitz.org](https://playground.kennethreitz.org).
+The weird chord at 2am finally has a doorbell. Ring it: [playground.pytheory.org](https://playground.pytheory.org).

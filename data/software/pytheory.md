@@ -4,7 +4,7 @@ PyTheory is a Python library for exploring music theory and making music computa
 
     $ uv add pytheory
 
-Or skip the install entirely: [PyTheory Playground](https://playground.kennethreitz.org) runs the whole library in your browser, with chord diagrams, a real-time tuner, microtonal scales, and a songwriter. [I wrote about it.](/essays/2026-06-12-pytheory_playground)
+Or skip the install entirely: [PyTheory Playground](https://playground.pytheory.org) runs the whole library in your browser, with chord diagrams, a real-time tuner, microtonal scales, and a songwriter. [I wrote about it.](/essays/2026-06-12-pytheory_playground)
 
 ## Theory
 
