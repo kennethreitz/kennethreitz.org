@@ -2,7 +2,7 @@
 
 > *"We are what we pretend to be, so we must be careful about what we pretend to be."* — [Kurt Vonnegut](https://en.wikipedia.org/wiki/Kurt_Vonnegut)
 
-Three hundred and eight essays spanning nearly two decades of thinking out loud. From early tech commentary to consciousness research, from Python library announcements to the nature of mind itself — this is the full arc of Kenneth's written thought.
+Three hundred and nine essays spanning nearly two decades of thinking out loud. From early tech commentary to consciousness research, from Python library announcements to the nature of mind itself — this is the full arc of Kenneth's written thought.
 
 ---
 
@@ -234,6 +234,7 @@ The gift economy, community stewardship, and what happens when you give everythi
 - [The Hitchhiker's Guide to Python, Now Published!](/essays/2016-01-the_hitchhikers_guide_to_python_now_published)
 - [The Lego Bricks Era](/essays/2026-03-18-values_i_outgrew_and_the_ones_that_stayed)
 - [The Maintainer Is the Interface](/essays/2026-03-22-the_maintainer_is_the_interface)
+- [The Open-Source Token Playbook](/essays/2026-12-26-the_open_source_token_playbook)
 - [The Reality of Developer Burnout](/essays/2017-01-the_reality_of_developer_burnout)
 - [The Tool vs. The Community](/essays/2025-09-the_tool_vs_the_community)
 - [Don't Read the Comments](/essays/2026-04-10-dont_read_the_comments)
