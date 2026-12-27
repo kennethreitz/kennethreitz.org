@@ -2,7 +2,7 @@
 
 > *"We are what we pretend to be, so we must be careful about what we pretend to be."* — [Kurt Vonnegut](https://en.wikipedia.org/wiki/Kurt_Vonnegut)
 
-Three hundred and eleven essays spanning nearly two decades of thinking out loud. From early tech commentary to consciousness research, from Python library announcements to the nature of mind itself — this is the full arc of Kenneth's written thought.
+Three hundred and twelve essays spanning nearly two decades of thinking out loud. From early tech commentary to consciousness research, from Python library announcements to the nature of mind itself — this is the full arc of Kenneth's written thought.
 
 ---
 
@@ -367,6 +367,7 @@ Infinite State releases, production notes, and the creative process.
 - [Interpretations: An Album Written in Python](/essays/2026-04-01-interpretations_an_album_written_in_python)
 - [New Album, Messengers Rising Available](/essays/2017-01-new_album_messengers_rising_available)
 - [New EP — Alchemical Divorce](/essays/2017-01-01-new_ep_alchemical_divorce)
+- [Soul Food](/essays/2026-12-27-soul_food)
 - [Third Studio Album, Resolution, Now Available!](/essays/2017-01-third_studio_album_resolution_now_available)
 - [Understanding Ableton Push](/essays/2013-01-understanding_ableton_push)
 - [Video Portrait: Infinite State](/essays/2013-01-video_portrait_kenneth_reitz_infinite_state)
