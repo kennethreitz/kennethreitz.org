@@ -27,6 +27,13 @@ flowchart LR
 
 ---
 
+## Essays
+
+- [What Trauma Knows Before We Do](/essays/2026-12-26-what_trauma_knows_before_we_do): How the body knows before the mind, and how naming the truth together brings peace
+- [Trauma Doesn't Come With a Blueprint](/essays/2026-12-26-trauma_doesnt_come_with_a_blueprint): Living in the fog before clarity, and owning the damage done along the way
+
+---
+
 ## Related
 
 - [Psychology](/knowledge/psychology): Domain index

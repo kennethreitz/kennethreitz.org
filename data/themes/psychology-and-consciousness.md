@@ -25,6 +25,8 @@ These explorations emerge from fifteen years of pattern recognition across progr
 
 ### Living with Different Architecture
 
+- [**What Trauma Knows Before We Do**](/essays/2026-12-26-what_trauma_knows_before_we_do) — The nervous system registers an unspoken wound before conscious understanding catches up.
+- [**Trauma Doesn't Come With a Blueprint**](/essays/2026-12-26-trauma_doesnt_come_with_a_blueprint) — Piecing together a hidden wound from fragments, and separating an old injury from who I am.
 - [**The Gift of Disordered Perception**](/essays/2025-09-01-the_gift_of_disordered_perception) — Neurodivergent consciousness as debugging tool. Different optimization for different problems.
 - [**What Schizoaffective Disorder Actually Feels Like**](/essays/2025-09-04-what_schizoaffective_disorder_actually_feels_like) — Precise phenomenological description of a mind where reality-testing operates differently.
 - [**The Prophet's Frequency**](/essays/2025-09-08-the_prophets_frequency_on_reading_divine_static) — What happens when consciousness loses grounding in consensual reality.

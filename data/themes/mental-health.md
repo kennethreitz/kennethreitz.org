@@ -22,6 +22,11 @@ This thread collects the lived experience, the design implications, and the hone
 - [**The Gift of Disordered Perception**](/essays/2025-09-01-the_gift_of_disordered_perception) — Different doesn't mean broken. It means different optimization for different problems.
 - [**When the Simulation Speaks Back**](/essays/2025-09-13-when-the-simulation-speaks-back) — Using AI during a schizoaffective episode.
 
+### Trauma & Healing
+
+- [**What Trauma Knows Before We Do**](/essays/2026-12-26-what_trauma_knows_before_we_do) — The body senses an unspoken wound before the mind can explain it. On nonlinear healing, the Book of Tobit, and the quiet that follows when two people name the truth and pray together.
+- [**Trauma Doesn't Come With a Blueprint**](/essays/2026-12-26-trauma_doesnt_come_with_a_blueprint) — Years of living with fragments and fallout before seeing the root. Understanding where my own bad choices came from doesn't excuse them, but it ends the guesswork and makes rebuilding possible.
+
 ### Designing for Mental Health
 
 - [**Breaking Changes**](/essays/2026-06-11-breaking_changes) — The DSM has a version number, and its maintainers treat it like software. Deprecated diagnoses, identities with no migration path, and why the communities who forked their labels had the right idea.

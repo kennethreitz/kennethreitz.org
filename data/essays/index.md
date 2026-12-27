@@ -288,11 +288,11 @@ The clinical reality, documented with the same precision Kenneth brings to code.
 - [The Meditation Trap](/essays/2025-09-08-the_meditation_trap_when_mindfulness_makes_things_worse)
 - [The Mind Builds an API](/essays/2026-08-20-the_mind_builds_an_api)
 - [The Unit](/essays/2026-06-06-the_unit)
+- [Trauma Doesn't Come With a Blueprint](/essays/2026-12-26-trauma_doesnt_come_with_a_blueprint)
 - [Understanding Empathy, Narcissism, and Mental Illness](/essays/2016-01-understanding_empathy_narcissism_and_mental_illness)
 - [What Schizoaffective Disorder Actually Feels Like](/essays/2025-09-04-what_schizoaffective_disorder_actually_feels_like)
 - [What Success Looks Like](/essays/2026-04-06-what_success_looks_like)
 - [What Trauma Knows Before We Do](/essays/2026-12-26-what_trauma_knows_before_we_do)
-- [Trauma Doesn't Come With a Blueprint](/essays/2026-12-26-trauma_doesnt_come_with_a_blueprint)
 
 ---
 

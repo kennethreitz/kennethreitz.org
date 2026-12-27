@@ -53,6 +53,10 @@ I write about mental health the way I write about code—honestly, technically, 
 - [What Schizoaffective Disorder Actually Feels Like](/essays/2025-09-04-what_schizoaffective_disorder_actually_feels_like) *(2025)*
 - [On Mania](/essays/2024-01-on-mania) *(2024)*
 
+**Trauma & Healing:**
+- [What Trauma Knows Before We Do](/essays/2026-12-26-what_trauma_knows_before_we_do) *(2026)*
+- [Trauma Doesn't Come With a Blueprint](/essays/2026-12-26-trauma_doesnt_come_with_a_blueprint) *(2026)*
+
 **Consciousness & Perception:**
 - [The Mind Builds an API](/essays/2026-08-20-the_mind_builds_an_api) *(2026)*
 - [Handwriting on the Floor](/essays/2026-06-11-handwriting_on_the_floor) *(2026)*
