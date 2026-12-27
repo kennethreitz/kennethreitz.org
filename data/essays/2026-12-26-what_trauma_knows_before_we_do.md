@@ -2,79 +2,77 @@
 
 *December 2026*
 
-There is a strange kind of grief that shows up before you have a name for it.
+For a long time, I knew something was wrong in my own house before I could explain why.
 
-You walk into a room, or sit across from someone you love, and everything on the surface looks ordinary. Nobody is yelling. Nothing obvious is broken. And yet something in your chest tightens anyway. Your shoulders climb half an inch toward your ears. Some quiet, watchful part of you starts scanning the perimeter for a threat it cannot point to.
+Nothing obvious was happening. Nobody was yelling. Everything looked normal from the outside. But I'd sit across from someone I love and feel my chest tighten up anyway. My shoulders would tense. Part of me was bracing for something, and I had no idea what.
 
-For a long time, I tried to outthink that feeling. I am a programmer by trade and a problem-solver by habit; when an alarm goes off, I want a stack trace. If I cannot find the bug, I assume the sensor is faulty.
+My first instinct was to outthink it. That's usually what I do. If something feels off, I want a timeline and a clear reason. When I couldn't find one, I figured I was just being anxious or overreacting.<label for="sn-body-knows" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-body-knows" class="margin-toggle"/><span class="sidenote">This is deeply annoying if you're someone who solves problems by thinking harder. I spent years trying to out-reason nervous system responses that didn't care how solid my logic was. You can't argue your body out of feeling unsafe.</span>
 
-It took me years to learn the harder, simpler truth: the heart always knows.
+I was wrong. The heart knows before the head does.
 
 ## Before the Mind Catches Up
 
-Our rational minds are slower than we like to admit. They wait for timelines, receipts, and clean explanations. They want the story to make sense before they will grant it permission to hurt.
+My rational mind is slower than I like to admit. It wants facts and clean explanations before it will agree that something hurts.
 
-The body doesn't wait. The nervous system registers a fracture in the air long before conscious thought can assemble the facts. You feel a shift in the person you share your life with—a flinch, a distance, an unspoken weight they are carrying alone—and even if neither of you has words for it yet, some deeper part of you already knows something is wrong.
+The body doesn't wait for that. When someone I share my life with is carrying an unspoken weight—a flinch, a distance, something neither of us has words for yet—my body picks up on it anyway. I didn't need the full story to feel that something was off.
 
-When you carry an unnamed wound inside a relationship, it doesn't stay neatly parked in the past. It leaks into the present. You start reacting to shadows. Fear makes you do strange things: you hold on too tightly, or you pull away too fast, or you brace for impact on a Tuesday afternoon when nobody has thrown a punch. You wonder why the air in your own house feels heavy.
+I won't get into the details here, because they aren't the point. The point is what happens when an unnamed wound sits inside a relationship. It doesn't stay in the past. It leaks into ordinary days. I started reacting to things that weren't even happening. Fear makes me do dumb things: hold on too tight, pull away too fast, brace for an argument on a quiet Tuesday afternoon when nobody has done anything wrong.
 
-The body is not being dramatic when it does this. It is trying to protect you from a danger that hasn't been spoken out loud yet.
+That isn't your body being dramatic. It's your nervous system trying to protect you from something that hasn't been spoken out loud yet.
 
-## Healing Isn't a Straight Line
+## Healing Isn't Linear
 
-We like to talk about healing as if it were a software migration—a clean cutover from an old, broken state to a new, healthy one. You identify the trauma, you talk about it, you cry, you forgive, and you move on. Check the box. Close the ticket.
+I used to think healing worked in a straight line. You figure out what happened, you talk about it, you cry, you forgive, and you're done with it.
 
-Real healing looks nothing like that.
+It doesn't work like that. Not at all.
 
-Healing isn't linear. It loops. It settles for months, and then a season turns, or a quiet evening opens a door you forgot was there, and the same old ache resurfaces—not because you failed, and not because you are back at square one, but because you are finally safe enough to look at the next layer of it.
+Healing loops. Things will be calm for months, and then a season turns or a quiet evening hits the wrong nerve, and the same old ache shows back up. For a long time, I took that to mean we'd failed, or that I was right back where I started. I don't think that anymore. Usually it just means things are finally safe enough for the next layer to surface.
 
-A nervous system that has spent years on guard does not stand down just because your intellect signed a peace treaty. Trust has to be learned in the body, slowly, in spirals. You circle the same truth from a little higher up each time. What used to knock you flat eventually becomes something you can sit beside without flinching. What used to feel like a verdict slowly turns into history.
+A nervous system that spent years on guard doesn't stand down just because my brain says the danger is over. Trust has to be learned in the body, slowly. We've had to come back around to the same truth more than once. Each time, it knocks me down a little less.
 
-If you are in the middle of that loop right now, wondering why something you thought you already dealt with is asking for your attention again: that isn't regression. That is how deep repair actually works.
+## The Book of Tobit
 
-## Naming the Shadow in the Walls
+When I've looked for language for what it feels like to live under an unspoken wound—and what it feels like when it finally breaks—I keep coming back to an old, half-forgotten book of Scripture: the Book of Tobit.
 
-When I have needed language for what it feels like to live under an unspoken wound—and what it feels like when that hold finally breaks—I have found myself returning to an old, half-forgotten book of scripture: the Book of Tobit.
+I don't read ancient texts looking for literal monsters under the bed. I read them because people thousands of years ago had the same nervous systems and the same relational grief we do. The old stories are often a lot more honest about it than modern self-help.
 
-I don't read ancient texts looking for spectacle or literal monsters under the bed. I read them because human beings have been living inside the same nervous systems and the same relational grief for thousands of years, and the old stories often describe psychological and spiritual realities more honestly than modern self-help ever does.
+In Tobit, a home is shadowed by Asmodeus—a destructive force whose whole business is attacking a marriage right at the threshold, isolating the people inside it, and leaving shame and confusion behind. Everyone around the household misunderstands what's going on. The pain is real, the wreckage is obvious, and the cause stays hidden in the dark.
 
-In the Book of Tobit, a home is shadowed by a figure named Asmodeus—a destructive force whose entire business is attacking a bond right at its threshold, isolating the people inside it, and leaving shame and confusion in its wake. Everyone around the household misunderstands what is happening. The pain is real, the wreckage is visible, and yet the cause stays hidden in the dark.
+What gets me about the story isn't the demon. It's how the healing works.
 
-What strikes me most about the story isn't the shadow itself. It's how the healing actually happens.
+First, there's plain honesty before God—just telling the truth in the quiet. Then the angel Raphael shows up, whose name literally means *God heals*. Deliverance in Tobit isn't some big dramatic battle. It's bringing what was hiding in the dark into the light, naming it for what it is, and refusing to let it live in the house anymore.
 
-First, there is honesty before God—a plain, unadorned insistence on truth and innocence in the quiet. Then comes the angel Raphael, whose name literally means *God heals*. Deliverance in Tobit isn't a theatrical battle. It is bringing what was hiding in the dark into the light, naming it clearly, and refusing to let it live in the walls of the house anymore.
+And look at what the couple does right afterward. They don't gloat. They don't spend the night rehashing every old fear. They get up, stand together, and pray—not as a performance, just honestly asking for mercy, safety, and the chance to grow old together in truth.
 
-And look at what the couple does immediately afterward. They don't gloat. They don't chase vengeance. They don't spend the night rehearsing every old terror. They get up, stand together, and pray—not as a performance, not as a superstition, but with real, shared intention for mercy, safety, and the grace to grow old together in sincerity and truth.
+The very next verse says: *they both went to sleep for the night.*
 
-And then the very next verse simply says: *they both went to sleep for the night.*
+If you've ever lived with trauma, you know how huge that one sentence is. Sleep is what happens when the alarm finally shuts off.
 
-If you have ever lived with trauma, you know how radical that sentence is. Sleep is what happens when the threat scanner finally shuts off.
+There's a line in Philippians about "the peace of God, which passeth all understanding" keeping your hearts and minds.<label for="sn-phroureo" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-phroureo" class="margin-toggle"/><span class="sidenote">The Greek word translated as *keep* in Philippians 4:7 is *phroureo* — a military word. It means a garrison standing watch at the gate so you don't have to. That's the best description of nervous-system peace I've ever come across.</span> When two people finally stop hiding from what happened, name it out loud, and pray together—really meaning it, asking for healing for themselves and for each other's frayed nervous systems—something actually shifts. The guard duty ends. You can finally go to sleep.
 
-There is a line in Philippians about "the peace of God, which passeth all understanding" keeping your hearts and minds. The Greek word translated as *keep*—*phroureo*—is a military word. It means a garrison standing watch at the gate so you don't have to. When two people finally stop hiding from the truth, name what hurt them, and pray together with real intention—asking for healing for themselves, for each other, and for the frayed nervous systems they've been carrying—something genuinely shifts. The guard duty ends. You can finally put the weapon down and go to sleep.
+## Reiki
 
-## Holding Someone Else's Pain as Your Own
+I've seen the same thing from a completely different angle through Reiki.
 
-There is another practice that has taught me something remarkably similar, from a very different tradition: Reiki.
+I know how that sounds. Part of my own brain still flinches at the word.<label for="sn-reiki" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-reiki" class="margin-toggle"/><span class="sidenote">After my years around the New Age scene, I developed a strong allergy to anything that smells like spiritual consumerism. It took me a while to separate the subculture from the simple human reality of sitting with someone's pain without flinching.</span> I'm not interested in making grand claims I can't prove. I just pay attention to what works.
 
-I know how that word sounds to a lot of people—especially to the analytical, skeptical part of my own brain. I am not interested in making grand metaphysical claims I can't prove on a whiteboard. I am only interested in what actually seems to work in lived human experience.
+In Reiki, one of the basic movements is simple, even if it sounds weird when you say it out loud: you take another person's pain into your own field of awareness, and you hold it and heal it as if it were your own. You don't try to fix it from across the room. You don't lecture it or pull back from it. You step into the same quiet space as their hurt, feel the weight of it alongside them, and stay present with it until it starts to soften.
 
-In Reiki, one of the core movements is simple, even if it sounds strange when you say it out loud: you bring another person's pain into your own field of awareness, and you hold it and tend to it as if it were your own. You don't try to fix it from a safe distance. You don't lecture it. You don't flinch away from it. You step into the same quiet space as their hurt, let yourself feel the weight of it alongside them, and offer it stillness, warmth, and attention until it begins to soften.
+I don't really care whether you explain that through energy, co-regulation, or grace. In my experience, it works.
 
-For whatever reason—whether you explain it through energy, through mirror neurons and nervous-system co-regulation, or through grace—that shared-field process genuinely seems to work.
+We aren't sealed boxes. When someone I love is carrying something heavy, my nervous system already feels the static anyway. Staying detached doesn't protect either of us. It just leaves them alone in the dark with it.
 
-Human beings are not sealed containers. When someone I love is carrying a wound, my nervous system already feels the static of it anyway. Trying to stay detached doesn't protect either of us; it just leaves them alone in the dark with the thing that hurts.
+Whether I call it Reiki, calming each other's nervous systems, or praying side by side, it's the opposite of what trauma does. Trauma isolates. It convinces you that the weight is yours alone to hide. Taking someone else's pain into your own awareness breaks that. Without needing a speech, it says: *you don't have to carry this by yourself anymore.*
 
-When you instead sit together in honesty—whether you call it Reiki, co-regulation, or praying side by side—you are doing the exact opposite of what trauma does. Trauma isolates. It convinces you that the weight is yours alone to hide and survive. Shared presence breaks that spell. Taking someone's pain into your own awareness and holding it gently says, without needing a speech: *you don't have to carry this by yourself anymore.*
+## What's Left
 
-## What Is Left Behind
+The truth isn't always gentle when it finally comes out. Sometimes it hurts to look at. Sometimes it means grieving years you can't get back, or sitting with how much fear we were both carrying without realizing it.
 
-Truth isn't always gentle when it finally comes into the light. Sometimes it hurts to look at. Sometimes it asks you to grieve years you can't get back, or to sit quietly with how much fear both of you were carrying without realizing it.
+On the other side of it—after we name what's in the room, tend to each other's nervous systems, and pray together with everything we have—what's left isn't noise.
 
-And yet, on the other side of honesty—on the other side of naming the shadow, tending to each other's nervous systems, and praying together with everything you have—what is left behind isn't noise.
+It's just peace. Quiet, ordinary peace. My head is still. The house feels light again. The person next to me isn't braced for the next hit.
 
-It's peace. Quiet, ordinary, almost startling peace. The kind where your head is still, the house feels light again, and the person beside you is no longer braced for the next storm.
-
-The heart always knew something needed to be healed. It turns out the heart also knows, the very moment it arrives, what it feels like to finally be free.
+The heart knew something needed to be healed long before I did. Turns out it also knows, right away, when it's finally over.
 
 ---
 
