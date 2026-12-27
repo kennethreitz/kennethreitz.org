@@ -2,7 +2,7 @@
 
 > *"We are what we pretend to be, so we must be careful about what we pretend to be."* — [Kurt Vonnegut](https://en.wikipedia.org/wiki/Kurt_Vonnegut)
 
-Three hundred and nine essays spanning nearly two decades of thinking out loud. From early tech commentary to consciousness research, from Python library announcements to the nature of mind itself — this is the full arc of Kenneth's written thought.
+Three hundred and ten essays spanning nearly two decades of thinking out loud. From early tech commentary to consciousness research, from Python library announcements to the nature of mind itself — this is the full arc of Kenneth's written thought.
 
 ---
 
@@ -291,6 +291,7 @@ The clinical reality, documented with the same precision Kenneth brings to code.
 - [Understanding Empathy, Narcissism, and Mental Illness](/essays/2016-01-understanding_empathy_narcissism_and_mental_illness)
 - [What Schizoaffective Disorder Actually Feels Like](/essays/2025-09-04-what_schizoaffective_disorder_actually_feels_like)
 - [What Success Looks Like](/essays/2026-04-06-what_success_looks_like)
+- [What Trauma Knows Before We Do](/essays/2026-12-26-what_trauma_knows_before_we_do)
 
 ---
 
