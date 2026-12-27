@@ -75,3 +75,7 @@ And yet, on the other side of honesty—on the other side of naming the shadow, 
 It's peace. Quiet, ordinary, almost startling peace. The kind where your head is still, the house feels light again, and the person beside you is no longer braced for the next storm.
 
 The heart always knew something needed to be healed. It turns out the heart also knows, the very moment it arrives, what it feels like to finally be free.
+
+---
+
+*Read the companion essay: [Trauma Doesn't Come With a Blueprint](/essays/2026-12-26-trauma_doesnt_come_with_a_blueprint).*
