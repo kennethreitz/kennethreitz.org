@@ -36,6 +36,8 @@ Their scriptural sources are gathered in [Biblical Angels](/knowledge/angels-and
 
 **[Ars Goetia](/knowledge/angels-and-demons/ars-goetia)**, the seventy-two spirits of the *Lesser Key of Solomon*, each with its rank, its legions, and its office. The demonic counterpart to the angelic host.
 
+**[Asmodeus](/knowledge/angels-and-demons/asmodeus)**, the king of demons whose history runs from the Persian demon of wrath, through the Book of Tobit and the Talmud's Ashmedai, to the Christian demon of lust and the grimoires. His Goetic form is [Asmoday](/knowledge/angels-and-demons/ars-goetia/asmoday).
+
 Seen whole, the domain divides into two facing hierarchies whose seventy-two named spirits mirror one another across the wheel of the heavens:
 
 ```mermaid
@@ -56,4 +58,5 @@ flowchart TD
 - [Kabbalah](/knowledge/spirituality/kabbalah), the source of the names and hierarchies
 - [Tree of Life](/knowledge/tree-of-life), the spheres the archangels govern
 - [Mythology](/knowledge/mythology), the older gods behind many of these names
+- [Asmodeus](/knowledge/angels-and-demons/asmodeus), the demon of Tobit, the Talmud, and the grimoires
 - [Knowledge Hub](/knowledge)

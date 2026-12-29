@@ -104,6 +104,7 @@ GUARD_ALLOW = {
     "Hebrew Letters/He.md",
     "Angels & Demons/Angels/Raphael.md",
     "Angels & Demons/Ars Goetia/Asmoday.md",
+    "Angels & Demons/Asmodeus.md",
 }
 
 BUILTIN_GUARD = [

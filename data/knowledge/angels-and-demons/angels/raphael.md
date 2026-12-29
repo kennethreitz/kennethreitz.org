@@ -41,6 +41,7 @@ In the Kabbalistic scheme Raphael is enthroned at [Tiphareth](/knowledge/tree-of
 - [Tiphareth](/knowledge/tree-of-life/tiphareth) · [Kabbalah](/knowledge/spirituality/kabbalah) · [Tree of Life](/knowledge/tree-of-life)
 - [Biblical Angels](/knowledge/angels-and-demons/angels/biblical-angels)
 - [Angels & Demons](/knowledge/angels-and-demons)
+- [Asmodeus](/knowledge/angels-and-demons/asmodeus), the demon Raphael binds in the Book of Tobit
 
 Correspondences follow the Golden Dawn attributions: the four sixes of [Tiphareth](/knowledge/tree-of-life/tiphareth), and The Magician as the trump of his planet. Some sources swap Raphael and Michael between Tiphareth and Hod.
 

@@ -34,3 +34,4 @@ The Goetia says Asmoday gives the ring of virtues, teaches the arts of arithmeti
 - [Foras](/knowledge/angels-and-demons/ars-goetia/foras)
 - [Gaap](/knowledge/angels-and-demons/ars-goetia/gaap)
 - [Ars Goetia](/knowledge/angels-and-demons/ars-goetia)
+- [Asmodeus](/knowledge/angels-and-demons/asmodeus), the older figure behind this name, across Tobit, the Talmud, and Christian demonology
