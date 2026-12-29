@@ -49,6 +49,13 @@ Where code meets prayer. A decade of writing at the intersection of technology, 
 - [**Machina**](/poetry/machina) — "The yes/no ends with maybe so."
 - [**Soul Purpose**](/poetry/soul-purpose) — The Caduceus programming the minds of centuries and yugas beyond.
 
+## Love Poems
+
+- [**Cosmic Loves**](/poetry/cosmic-loves) — "We were two, now we're one!"
+- [**Space Between You and I**](/poetry/space-between-you-and-i) — Dreams, reassurance, and sticking together.
+- [**Work in Progress**](/poetry/work-in-progress) — "For some reason, this light feels like a place I can call my home."
+- [**Light of Her Eyes**](/poetry/light-of-her-eyes) — Recognizing a kindred spirit, and a promise to cherish that light.
+
 ## The Rest
 
 - [**The Blacklight**](/poetry/blacklight) — Gnosis, illumination, reconciliation.
