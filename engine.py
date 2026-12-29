@@ -2491,6 +2491,14 @@ async def catch_all(req, resp, *, path):
         api.redirect(resp, "/" + path.rstrip("/"), status_code=307)
         return
 
+    # Love poems moved into their own collection.
+    for slug in ("cosmic-loves", "space-between-you-and-i", "work-in-progress", "light-of-her-eyes"):
+        for suffix in ("", ".md", ".pdf"):
+            if path == f"poetry/{slug}{suffix}":
+                resp.status_code = 301
+                resp.headers["Location"] = f"/poetry/love-poems-for-sarah/{slug}{suffix}"
+                return
+
     file_path = DATA_DIR / f"{path}.md"
     dir_path = DATA_DIR / path
     index_path = dir_path / "index.md"

@@ -35,6 +35,15 @@ Where code meets prayer. A decade of writing at the intersection of technology, 
 - [**A Choice**](/poetry/flowetry/a-choice) — Shakespearean echoes in relationship navigation.
 - [**Drawing Patiently**](/poetry/flowetry/drawing-patiently) — Carving out flow.
 
+## February 2021 Love Poems for Sarah
+
+[The collection](/poetry/love-poems-for-sarah/) contains four love poems written for Sarah in February 2021.
+
+- [**Cosmic Loves**](/poetry/love-poems-for-sarah/cosmic-loves) — "We were two, now we're one!"
+- [**Space Between You and I**](/poetry/love-poems-for-sarah/space-between-you-and-i) — Dreams, reassurance, and sticking together.
+- [**Work in Progress**](/poetry/love-poems-for-sarah/work-in-progress) — "For some reason, this light feels like a place I can call my home."
+- [**Light of Her Eyes**](/poetry/love-poems-for-sarah/light-of-her-eyes) — Recognizing a kindred spirit, and a promise to cherish that light.
+
 ## Mental Health
 
 - [**Suggestive Subconscious**](/poetry/suggestive-subconcious) — Antipsychotic medications, creative decline, and the complexity underneath.
@@ -48,13 +57,6 @@ Where code meets prayer. A decade of writing at the intersection of technology, 
 - [**Spirits or Weights**](/poetry/spirits-or-weights) — Do you see the spirits or the weights?
 - [**Machina**](/poetry/machina) — "The yes/no ends with maybe so."
 - [**Soul Purpose**](/poetry/soul-purpose) — The Caduceus programming the minds of centuries and yugas beyond.
-
-## Love Poems
-
-- [**Cosmic Loves**](/poetry/cosmic-loves) — "We were two, now we're one!"
-- [**Space Between You and I**](/poetry/space-between-you-and-i) — Dreams, reassurance, and sticking together.
-- [**Work in Progress**](/poetry/work-in-progress) — "For some reason, this light feels like a place I can call my home."
-- [**Light of Her Eyes**](/poetry/light-of-her-eyes) — Recognizing a kindred spirit, and a promise to cherish that light.
 
 ## The Rest
 
