@@ -2355,6 +2355,11 @@ async def _serve_cached_pdf(resp, md_path, request_path, filename):
 @api.route("/{path:path}.pdf")
 async def serve_pdf(req, resp, *, path):
     """Generate and serve a PDF version of content."""
+    for slug in ("cosmic-loves", "space-between-you-and-i", "work-in-progress", "light-of-her-eyes"):
+        if path == f"poetry/{slug}":
+            resp.status_code = 301
+            resp.headers["Location"] = f"/poetry/love-poems-for-sarah/{slug}.pdf"
+            return
     file_path = DATA_DIR / f"{path}.md"
     if not file_path.exists():
         resp.status_code = 404
